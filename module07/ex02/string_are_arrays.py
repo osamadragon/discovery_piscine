@@ -1,0 +1,22 @@
+#!/usr/bin/env python3
+import sys
+
+if len(sys.argv) != 2:
+    print("none")
+else:
+    result = ""
+    for char in sys.argv[1]:
+        if char == "z":
+            result += "z"
+    if result == "":
+        print("none")
+    else:
+        print(result)
+
+
+
+
+osan = int(input("Enter a number: "))
+
+
+print(f"Your number is: {osan}")

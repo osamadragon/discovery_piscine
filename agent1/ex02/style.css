@@ -1,0 +1,11 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: sans-serif; background: #f5f6f8; color: #1a1a1a; line-height: 1.6; }
+.site-header { background: #2c5f8a; color: #fff; padding: 1.5rem; text-align: center; }
+.publication-name { font-family: Georgia, serif; font-size: 2rem; }
+.container { max-width: 1000px; margin: 2rem auto; padding: 0 1rem; }
+.section-title { font-family: Georgia, serif; font-size: 1.2rem; color: #2c5f8a; margin: 2rem 0 1rem; border-bottom: 1px solid #ddd; padding-bottom: 0.25rem; }
+.cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.card { background: #fff; border: 1px solid #e0e0e0; border-top: 4px solid #2c5f8a; border-radius: 6px; padding: 1rem; }
+.card-number { font-size: 0.7rem; font-weight: 700; color: #2c5f8a; background: #eaf1f8; display: inline-block; padding: 2px 8px; border-radius: 3px; margin-bottom: 0.5rem; }
+.card p { font-size: 0.9rem; margin-bottom: 0.4rem; }
+.site-footer { text-align: center; padding: 1.5rem; color: #666; font-size: 0.75rem; }

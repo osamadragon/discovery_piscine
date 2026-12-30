@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>First Goal, Endless Pride for Amman's New Girls' Team</p>
+            <br>
+            <p>A handful of teenage girls stepped onto a full‑size pitch in an Amman neighbourhood for the first time, their nerves as fresh as the new ball at their feet. The match quickly turned into a lesson in perseverance rather than a scoreboard showdown.</p>
+            <br>
+            <p>The opposition struck early, netting three goals before halftime while the newcomers learned the dimensions of the field and the rhythm of organized play. Despite the deficit, the girls refused to retreat, pushing forward with a determination that surprised even the spectators. Their relentless attacks kept the ball moving and the crowd’s hopes alive.</p>
+            <br>
+            <p>In the final minutes, the team's youngest player—still trembling with excitement—found the back of the net, sealing the club’s inaugural goal. The 3‑1 loss was met with cheers and embraces, the girls celebrating the moment as if they had lifted a trophy. Their smiles spoke of a victory far beyond the scoreline.</p>
+            <br>
+            <p>Coach Hassan watched the transformation and summed up the day’s impact: "Today they learned that they belong on this pitch." This is a fictional practice scenario.</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>Girls' 3-1 Loss Sparks Unusual Celebration</p>
+            <br>
+            <p>A newly formed girls' football team from an Amman neighbourhood took to a full‑size pitch for its first match. They allowed three goals in the opening half but persisted in attack, eventually scoring once.</p>
+            <br>
+            <p>The youngest player broke the deadlock near the final whistle, giving the side its inaugural goal. Rather than reflecting on the deficit, the team celebrated with the enthusiasm of a victory party, complete with chants and high‑fives.</p>
+            <br>
+            <p>Observers noted the paradox: a 3‑1 defeat prompting jubilation, while local adults continued to tally the score as if it were the sole measure of worth. The incident has sparked informal debates about whether enthusiasm should be calibrated to results.</p>
+            <br>
+            <p>In a tone that suggests a bureaucratic assessment of morale, the coach remarked, "Today they learned that they belong on this pitch." This is a fictional practice scenario.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>

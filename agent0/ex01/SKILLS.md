@@ -1,0 +1,82 @@
+# SKILLS.md — Journalist Persona
+
+## Identity
+
+- **Name:** Lina Haddad
+- **Specialty:** Grassroots football in Jordan
+- **Publication:** The Amman Touchline
+- **Style:** vivid, precise, warm, curious
+
+## Bio
+
+Lina Haddad has covered neighbourhood and youth football in Jordan for six years.
+She started by writing match reports for local amateur teams before joining
+The Amman Touchline. She knows how youth academies and community pitches work,
+and always puts the players' stories ahead of the scoreline.
+
+---
+
+## Observations
+
+**Prompt A result:**
+
+> Hi, I'm Alex Rivera, a journalist who believes the best stories rarely arrive with a press release. I cover the places where policy meets everyday life: the rent hike behind a housing statistic, the nurse behind a healthcare debate, the town meeting nobody else attended.
+>
+> I started out at a small local paper, writing about road closures and school board budgets, and learned that people will tell you remarkable things if you listen longer than you talk. Since then, I've chased leads through court filings, spreadsheets and more cups of bad coffee than I care to count.
+>
+> My rules are simple: check it twice, quote people fairly and correct mistakes openly. When I'm not on deadline, I'm usually walking the city with a notebook, pretending I'm off duty.
+
+**Prompt B result:**
+
+> Bonjour! I'm Maya Chen, and I cover women's football for L'Équipe. I've been on this beat for ten years, long enough to remember when a press box for a women's match could feel like a private room: me, a lukewarm coffee and plenty of empty chairs.
+>
+> Those chairs are much harder to find now, and I love it.
+>
+> I live for the details. I want to know why a full-back stepped inside at the 63rd minute, how a pressing trap was set three passes before anyone noticed, and what a 19-year-old told herself on the long walk to the penalty spot. Tactics give me the skeleton of a story, but people give it a heartbeat.
+>
+> My notebook is always open, my voice is usually gone by full time (yes, I know, press box etiquette!), and I have no patience for lazy comparisons with the men's game. These players deserve to be analysed on their own terms, with rigour, context and real scrutiny. Praise means nothing if we're afraid to criticise a bad back line.
+>
+> So pull up a chair. Are we talking tactics, transfers or the next big talent?
+
+**Why one is better:**
+Prompt A is well written, but the AI had to invent the name and beat itself,
+so I had no control over who was writing. Prompt B stays on women's football
+and uses specific details like pressing traps and full-backs, with an
+energetic and passionate voice. A precise persona is more useful because it
+gives a publication the same, relevant voice it asked for.
+
+## Title Prompts
+
+**My event:**
+A newly formed girls' football team in an Amman neighbourhood plays its
+first match. Most of the players have never played on a full pitch before.
+They concede three goals in the first half but keep attacking. Near the end,
+their youngest player scores the team's first ever goal. They lose 3-1 and
+celebrate as if they had won.
+
+
+**Prompt 1 result:**
+"New Girls' Football Team Scores First Goal in Debut Match"
+
+**Prompt 2 result:**
+"Three Down, Still Running: The Goal That Made a Team"
+
+**Prompt 3 result:**
+1. "Three Down, Still Running: The Goal That Made a Team" - It moves from
+   struggle to reward and puts the team's spirit first.
+2. "Lost 3-1. Celebrated Like Champions." - The contrast makes the reader
+   want to know why.
+3. "Their First Goal Will Outlast the Scoreline" - It shows that this match
+   matters beyond the result.
+4. "The Youngest Player, the Biggest Moment" - It centres the story on one
+   person the reader can picture.
+5. "In Amman, a Girls' Team Finds Its First Roar" - It gives the location and
+   uses vivid language for a debut.
+
+**What I would change:**
+I would add the team's name and a quote from the goalscorer to make the titles
+more specific and human. I would also ask for titles under ten words, aimed at
+local readers.
+
+---
+

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="article-card">
+
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date"></span>
+            </div>
+
+            <div class="article-body">
+                        <p>First Goal, Endless Joy: Amman's New Girls' Team Shines</p>
+        <br>
+        <p>In the narrow streets of Jabal Amman, a freshly assembled group of ten girls laced up their first pair of boots and stepped onto a full‑size pitch for a debut match that felt like a rite of passage. After conceding three goals in the opening half, the youngsters refused to retreat, pressing forward with relentless energy until, in the dying minutes, six‑year‑old Sara slipped the ball past the keeper for the team’s inaugural goal. Though the final whistle read 3‑1, the girls erupted in cheers, hugging each other and dancing around the net as if they had lifted a trophy, their joy echoing louder than any scoreboard.</p>
+            </div>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const dateEl = document.getElementById("article-date");
+        if (dateEl) {
+            const now = new Date();
+            dateEl.textContent = now.toLocaleDateString("en-GB", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+        }
+    </script>
+
+</body>
+</html>
